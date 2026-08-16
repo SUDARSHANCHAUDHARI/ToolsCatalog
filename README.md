@@ -1,6 +1,6 @@
 # SudarshanTechLabs Tools Catalog
 
-Fifty small, independent developer utilities maintained by SudarshanTechLabs. All repositories are currently private.
+Fifty small, independent developer utilities maintained by SudarshanTechLabs, plus a companion agent-build harness ([GroundedAgentKit](https://github.com/SUDARSHANCHAUDHARI/GroundedAgentKit)). All repositories are currently private.
 
 ## AI profiles and knowledge
 
@@ -86,6 +86,12 @@ Fifty small, independent developer utilities maintained by SudarshanTechLabs. Al
 | [InboxNote](https://github.com/SUDARSHANCHAUDHARI/InboxNote) | Capture quick notes into an Obsidian inbox. |
 | [PortKiller](https://github.com/SUDARSHANCHAUDHARI/PortKiller) | Find processes listening on TCP ports and stop selected servers. |
 | [ScreenRuler](https://github.com/SUDARSHANCHAUDHARI/ScreenRuler) | Measure interface elements with a pixel ruler overlay. |
+
+## Agent tooling (companion)
+
+| Project | Purpose |
+|---|---|
+| [GroundedAgentKit](https://github.com/SUDARSHANCHAUDHARI/GroundedAgentKit) | Installable grounded build-loop harness for Android projects: `install.sh` seeds `.claude/` hooks + a fresh-context `evaluator` agent + `PROGRESS.md`; `loop.sh` runs builder → evaluator until every feature in `feature-status.json` reports `"passes": true`. Adapted from anthropics/cwc-long-running-agents (Apache-2.0). |
 
 ## Status legend
 
