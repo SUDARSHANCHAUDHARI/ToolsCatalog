@@ -3,6 +3,8 @@
 Audit date: 2026-08-10
 Scope: 50 private repositories under `SUDARSHAN_CODE/sudarshan_repos/Tools`
 
+> **Stale:** this audit is dated 2026-08-10 and has not been regenerated. It covers 50 repositories; README.md now lists 52 (GroundedAgentKit and GoldSmith are not covered), so the figures below are out of date.
+
 ## Executive summary
 
 - 50 repositories found; all owned by `SUDARSHANCHAUDHARI`.
