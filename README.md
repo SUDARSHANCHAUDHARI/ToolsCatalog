@@ -1,6 +1,6 @@
 # SudarshanTechLabs Tools Catalog
 
-Catalog for **51** private repositories maintained by SudarshanTechLabs: 50 small, independent developer utilities plus the companion agent-build harness [GroundedAgentKit](https://github.com/SUDARSHANCHAUDHARI/GroundedAgentKit).
+Catalog for **52** private repositories maintained by SudarshanTechLabs: 51 small, independent developer utilities plus the companion agent-build harness [GroundedAgentKit](https://github.com/SUDARSHANCHAUDHARI/GroundedAgentKit).
 
 ## AI profiles and knowledge
 
@@ -40,6 +40,7 @@ Catalog for **51** private repositories maintained by SudarshanTechLabs: 50 smal
 | Tool | Purpose |
 |---|---|
 | [ChangelogBuilder](https://github.com/SUDARSHANCHAUDHARI/ChangelogBuilder) | Turn Git history into release notes and Play Store changelogs. |
+| [GoldSmith](https://github.com/SUDARSHANCHAUDHARI/GoldSmith) | Generate App Store and Google Play screenshots and previews with Maestro-driven, security-first flows. |
 | [ListingSnapshot](https://github.com/SUDARSHANCHAUDHARI/ListingSnapshot) | Version and compare Google Play and App Store listing text. |
 | [MappingVault](https://github.com/SUDARSHANCHAUDHARI/MappingVault) | Archive R8/ProGuard mappings by app and version. |
 | [PlayAssetKit](https://github.com/SUDARSHANCHAUDHARI/PlayAssetKit) | Generate Google Play listing graphics from a source image. |
