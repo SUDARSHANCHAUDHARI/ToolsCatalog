@@ -1,6 +1,6 @@
 # SudarshanTechLabs Tools Catalog
 
-Catalog for **52** private repositories maintained by SudarshanTechLabs: 51 small, independent developer utilities plus the companion agent-build harness [GroundedAgentKit](https://github.com/SUDARSHANCHAUDHARI/GroundedAgentKit).
+Catalog for **53** private repositories maintained by SudarshanTechLabs: 52 small, independent developer utilities plus the companion agent-build harness [GroundedAgentKit](https://github.com/SUDARSHANCHAUDHARI/GroundedAgentKit).
 
 ## AI profiles and knowledge
 
@@ -74,6 +74,7 @@ Catalog for **52** private repositories maintained by SudarshanTechLabs: 51 smal
 | [QRBeam](https://github.com/SUDARSHANCHAUDHARI/QRBeam) | Turn links into QR codes for real-device testing. |
 | [ScreenshotOCR](https://github.com/SUDARSHANCHAUDHARI/ScreenshotOCR) | Extract selected screen text with macOS Vision. |
 | [TestDataGen](https://github.com/SUDARSHANCHAUDHARI/TestDataGen) | Generate realistic fake data for form testing. |
+| [VisualReview](https://github.com/SUDARSHANCHAUDHARI/VisualReview) | Screenshot app pages, mark changes on them in the browser, and hand structured feedback to an AI agent. |
 
 ## macOS productivity and design
 
