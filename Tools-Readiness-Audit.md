@@ -1,26 +1,25 @@
 # Tools Portfolio Readiness Audit
 
-Audit date: 2026-08-10
-Scope: 50 private repositories under `SUDARSHAN_CODE/sudarshan_repos/Tools`
-
-> **Stale:** this audit is dated 2026-08-10 and has not been regenerated. It covers 50 repositories; README.md now lists 52 (GroundedAgentKit and GoldSmith are not covered), so the figures below are out of date.
+Audit date: 2026-12-25
+Scope: 53 private repositories under `SUDARSHAN_CODE/sudarshan_repos/Tools`
 
 ## Executive summary
 
-- 50 repositories found; all owned by `SUDARSHANCHAUDHARI`.
-- All 50 are clean, on `main`, and synchronized with their upstream branch.
-- All 50 contain a README, MIT license, and `.gitignore`.
-- All 50 have GitHub About descriptions and focused topics.
-- No repository has a release tag.
-- 18 READMEs explicitly mark the tool as unverified.
-- One repository contains tests; runtime testing was explicitly excluded from this audit.
-- No GitHub Actions workflows exist; none were added or changed.
-- Static secret-pattern scan found no likely embedded credentials.
-- TruffleHog verified-secret history scan: 50 clean repositories, zero findings, zero failures.
-- No high-risk credential, signing, `.env`, or private-key files were found.
-- No `shell=True`, `eval`, or `exec` usage was found.
+- 53 repositories found; all owned by `SUDARSHANCHAUDHARI`, all private, none archived.
+- All 53 are on `main` and level with their last-fetched upstream branch. 52 are clean; GoldSmith has 1 uncommitted change.
+- All 53 contain a README, a license, and `.gitignore`.
+- All 53 have GitHub About descriptions; all except GoldSmith have topics.
+- No local clone has a release tag.
+- 18 READMEs explicitly mark the tool as not yet verified.
+- 14 repositories contain test files; none were run for this audit.
+- No GitHub Actions workflow files exist; none were added or changed.
+- Gitleaks scan of all 53 local Git histories: no leaks found.
+- No tracked `.env`, keystore, signing, private-key, or `local.properties` files were found.
+- No `shell=True`, `eval`, or `exec` calls were found.
 
 ## Completed improvements
+
+These were completed during the original 2026-08-10 audit, which covered 50 repositories:
 
 - Created the private [ToolsCatalog](https://github.com/SUDARSHANCHAUDHARI/ToolsCatalog) umbrella repository.
 - Published a searchable, categorized catalog covering all 50 independent tools.
@@ -55,7 +54,7 @@ These require a real device, Simulator, credential, GUI, dependency, or elevated
 - ScreenshotOCR
 - SimShooter
 
-### No unverified warning (32)
+### No unverified warning (35)
 
 These have no README warning, but this audit did not execute them:
 
@@ -73,6 +72,8 @@ These have no README warning, but this audit did not execute them:
 - DevPad
 - DiskReclaimer
 - EnvDoctor
+- GoldSmith
+- GroundedAgentKit
 - InboxNote
 - KeystoreInspector
 - ListingSnapshot
@@ -91,17 +92,19 @@ These have no README warning, but this audit did not execute them:
 - StringSweeper
 - TestDataGen
 - VersionSync
+- VisualReview
 
-“No warning” is not equivalent to release verification. Existing project notes report that approximately 34 tools were previously checked against real data, but repository-level evidence is not consistent enough to create releases safely without additional validation.
+“No warning” is not equivalent to release verification. Project notes cited in the 2026-08-10 audit reported that approximately 34 tools had been checked against real data, but repository-level evidence is not consistent enough to create releases safely without additional validation.
 
 ## Documentation findings
 
-All repositories have baseline README, license, requirements, and usage information. Installation and portfolio-discovery gaps were remediated during this work. The remaining common gaps are:
+All 53 repositories have a README and a license. GoldSmith and GroundedAgentKit do not link back to ToolsCatalog. The remaining common gaps are:
 
-1. No consistent project-status or verification section.
-2. No documented verification command for 49 repositories.
-3. No release history or tags.
-4. No repository-local `AGENTS.md`; the global Sudarshan rules currently provide coverage.
+1. No test files in 39 repositories.
+2. No release tags.
+3. No repository-local `AGENTS.md`; the global Sudarshan rules currently provide coverage.
+
+The 2026-08-10 audit also found no consistent verification section or documented verification command in most repositories; that was not rechecked.
 
 Recommended README template additions:
 
@@ -115,9 +118,8 @@ Recommended README template additions:
 
 ### Passed static checks
 
-- No committed verified secrets across Git history.
-- No recognizable GitHub, Google, OpenAI, or private-key token patterns.
-- No `.env`, keystore, signing, certificate, private-key, or local-properties files.
+- Gitleaks found no secrets in any of the 53 local Git histories. The 2026-08-10 TruffleHog scan was not repeated.
+- No tracked `.env`, keystore, signing, private-key, or `local.properties` files.
 - No direct dynamic execution through `eval`, `exec`, or `shell=True`.
 - GitHub Actions exposure is absent because no workflows exist.
 
