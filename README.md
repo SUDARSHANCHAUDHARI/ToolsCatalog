@@ -2,6 +2,8 @@
 
 Catalog for **53** repositories maintained by SudarshanTechLabs: 52 small, independent developer utilities (private) plus the companion agent-build harness [GroundedAgentKit](https://github.com/SUDARSHANCHAUDHARI/GroundedAgentKit) (public).
 
+Links to the private repositories open only for the owner. Other visitors see GitHub's "404" page.
+
 ## AI profiles and knowledge
 
 | Tool | Purpose |

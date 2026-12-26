@@ -22,7 +22,7 @@ Scope: 53 repositories under `SUDARSHAN_CODE/sudarshan_repos/Tools`
 
 These were completed during the original 2026-08-10 audit, which covered 50 repositories:
 
-- Created the private [ToolsCatalog](https://github.com/SUDARSHANCHAUDHARI/ToolsCatalog) umbrella repository.
+- Created the [ToolsCatalog](https://github.com/SUDARSHANCHAUDHARI/ToolsCatalog) umbrella repository.
 - Published a searchable, categorized catalog covering all 50 independent tools.
 - Published this readiness, security, privacy, and consolidation audit.
 - Added a repository-specific clone/install starting point to all 50 READMEs.
