@@ -1,11 +1,12 @@
 # Tools Portfolio Readiness Audit
 
 Audit date: 2026-12-25
-Scope: 53 private repositories under `SUDARSHAN_CODE/sudarshan_repos/Tools`
+Visibility updated: 2026-12-26
+Scope: 53 repositories under `SUDARSHAN_CODE/sudarshan_repos/Tools`
 
 ## Executive summary
 
-- 53 repositories found; all owned by `SUDARSHANCHAUDHARI`, all private, none archived.
+- 53 repositories found; all owned by `SUDARSHANCHAUDHARI`, 52 private and 1 public (GroundedAgentKit), none archived.
 - All 53 are on `main` and level with their last-fetched upstream branch. 52 are clean; GoldSmith has 1 uncommitted change.
 - All 53 contain a README, a license, and `.gitignore`.
 - All 53 have GitHub About descriptions; all except GoldSmith have topics.
