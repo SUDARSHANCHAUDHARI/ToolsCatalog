@@ -1,6 +1,6 @@
 # SudarshanTechLabs Tools Catalog
 
-Catalog for **53** private repositories maintained by SudarshanTechLabs: 52 small, independent developer utilities plus the companion agent-build harness [GroundedAgentKit](https://github.com/SUDARSHANCHAUDHARI/GroundedAgentKit).
+Catalog for **53** repositories maintained by SudarshanTechLabs: 52 small, independent developer utilities (private) plus the companion agent-build harness [GroundedAgentKit](https://github.com/SUDARSHANCHAUDHARI/GroundedAgentKit) (public).
 
 ## AI profiles and knowledge
 
