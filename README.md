@@ -1,6 +1,6 @@
 # SudarshanTechLabs Tools Catalog
 
-Catalog for **53** repositories maintained by SudarshanTechLabs: 52 small, independent developer utilities (private) plus the companion agent-build harness [GroundedAgentKit](https://github.com/SUDARSHANCHAUDHARI/GroundedAgentKit) (public).
+Catalog for **52** repositories maintained by SudarshanTechLabs: 51 small, independent developer utilities (private) plus the companion agent-build harness [GroundedAgentKit](https://github.com/SUDARSHANCHAUDHARI/GroundedAgentKit) (public).
 
 Links to the private repositories open only for the owner. Other visitors see GitHub's "404" page.
 
@@ -66,7 +66,6 @@ Links to the private repositories open only for the owner. Other visitors see Gi
 
 | Tool | Purpose |
 |---|---|
-| [BugJam](https://github.com/SUDARSHANCHAUDHARI/BugJam) | Package browser context and repro steps into a local HTML bug report. |
 | [CrashSymbolicator](https://github.com/SUDARSHANCHAUDHARI/CrashSymbolicator) | De-obfuscate Android R8/ProGuard stack traces. |
 | [DeepLinkTester](https://github.com/SUDARSHANCHAUDHARI/DeepLinkTester) | Launch links on Android devices and iOS Simulators. |
 | [LogGrabber](https://github.com/SUDARSHANCHAUDHARI/LogGrabber) | Capture filtered device logs into issue-ready files. |

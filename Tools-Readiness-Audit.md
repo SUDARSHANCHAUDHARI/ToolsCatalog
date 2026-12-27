@@ -4,6 +4,8 @@ Audit date: 2026-12-25
 Visibility updated: 2026-12-26
 Scope: 53 repositories under `SUDARSHAN_CODE/sudarshan_repos/Tools`
 
+> **Update 2026-12-27:** BugJam is a Chrome extension and moved to the [Chrome Extensions Catalog](https://github.com/SUDARSHANCHAUDHARI/ChromeExtensionsCatalog). The Tools category now has 52 repositories, 51 private and 1 public. The counts and lists below are as audited and still include BugJam.
+
 ## Executive summary
 
 - 53 repositories found; all owned by `SUDARSHANCHAUDHARI`, 52 private and 1 public (GroundedAgentKit), none archived.
