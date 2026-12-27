@@ -1,17 +1,17 @@
 # SudarshanTechLabs Tools Catalog
 
-Catalog for **52** repositories maintained by SudarshanTechLabs: 51 small, independent developer utilities (private) plus the companion agent-build harness [GroundedAgentKit](https://github.com/SUDARSHANCHAUDHARI/GroundedAgentKit) (public).
+Catalog for **52** repositories maintained by SudarshanTechLabs: 51 small, independent developer utilities plus the companion agent-build harness [GroundedAgentKit](https://github.com/SUDARSHANCHAUDHARI/GroundedAgentKit). 47 are public and 5 are private.
 
-Links to the private repositories open only for the owner. Other visitors see GitHub's "404" page.
+The private ones are marked *(private)* below. Their links open only for the owner; other visitors see GitHub's "404" page.
 
 ## AI profiles and knowledge
 
 | Tool | Purpose |
 |---|---|
-| [AIUsageMeter](https://github.com/SUDARSHANCHAUDHARI/AIUsageMeter) | Track token usage and estimated API-equivalent cost across Claude Code and Codex profiles. |
-| [BackupSentinel](https://github.com/SUDARSHANCHAUDHARI/BackupSentinel) | Protect shared AI-agent hooks and skills with off-tree snapshots and drift detection. |
-| [MemoryExplorer](https://github.com/SUDARSHANCHAUDHARI/MemoryExplorer) | Browse and search Claude Code memory files through a unified local HTML interface. |
-| [ProfileCockpit](https://github.com/SUDARSHANCHAUDHARI/ProfileCockpit) | Monitor personal and work Claude Code and Codex profiles from the macOS menu bar. |
+| [AIUsageMeter](https://github.com/SUDARSHANCHAUDHARI/AIUsageMeter) *(private)* | Track token usage and estimated API-equivalent cost across Claude Code and Codex profiles. |
+| [BackupSentinel](https://github.com/SUDARSHANCHAUDHARI/BackupSentinel) *(private)* | Protect shared AI-agent hooks and skills with off-tree snapshots and drift detection. |
+| [MemoryExplorer](https://github.com/SUDARSHANCHAUDHARI/MemoryExplorer) *(private)* | Browse and search Claude Code memory files through a unified local HTML interface. |
+| [ProfileCockpit](https://github.com/SUDARSHANCHAUDHARI/ProfileCockpit) *(private)* | Monitor personal and work Claude Code and Codex profiles from the macOS menu bar. |
 
 ## Android and device tooling
 
@@ -86,7 +86,7 @@ Links to the private repositories open only for the owner. Other visitors see Gi
 | [ContrastChecker](https://github.com/SUDARSHANCHAUDHARI/ContrastChecker) | Calculate WCAG contrast ratios and AA/AAA results. |
 | [DevPad](https://github.com/SUDARSHANCHAUDHARI/DevPad) | Provide compact everyday development utilities. |
 | [HostsToggler](https://github.com/SUDARSHANCHAUDHARI/HostsToggler) | Enable and disable named macOS hosts-file blocks. |
-| [InboxNote](https://github.com/SUDARSHANCHAUDHARI/InboxNote) | Capture quick notes into an Obsidian inbox. |
+| [InboxNote](https://github.com/SUDARSHANCHAUDHARI/InboxNote) *(private)* | Capture quick notes into an Obsidian inbox. |
 | [PortKiller](https://github.com/SUDARSHANCHAUDHARI/PortKiller) | Find processes listening on TCP ports and stop selected servers. |
 | [ScreenRuler](https://github.com/SUDARSHANCHAUDHARI/ScreenRuler) | Measure interface elements with a pixel ruler overlay. |
 
